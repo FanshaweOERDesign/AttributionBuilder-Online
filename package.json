@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test:e2e": "cypress run",
+    "test:live": "cypress run --config-file cypress.live.config.js",
     "test:smoke": "cypress run --config-file cypress.smoke.config.js"
   },
   "engines": {
